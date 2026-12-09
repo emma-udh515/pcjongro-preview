@@ -390,8 +390,8 @@
 .sj_core_in{position:relative;width:870px;margin:0 auto;}
 .sj_core_in .sj_yt{width:790px;margin:40px auto 0;}
 .sj_core_grid{position:relative;width:790px;margin:60px auto 0;display:grid;grid-template-columns:repeat(2,380px);gap:60px 30px;justify-content:center;}
-.sj_core_grid .sj_reveal{transform:translateY(90px);}
-.sj_core_grid .sj_reveal.on{transform:none;}
+.sj_core_grid .sj_reveal{opacity:0;transform:translateY(90px);transition:opacity 1s, transform 1s cubic-bezier(.22,1,.36,1);}
+.sj_core_grid .sj_reveal.on{opacity:1;transform:none;}
 .sj_core_grid .sj_reveal:nth-child(even){transition-delay:.15s;}
 .sj_core_grid .sj_reveal:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;}
 .sj_core_grid .sj_ph,.sj_core_grid img{width:380px !important;}
@@ -558,11 +558,10 @@ mark.chk:after{content:' [평촌 확인]';font-size:11px;color:#b8860b;font-weig
   .sj_stack{top:60px;margin-bottom:20px;border-radius:16px;}
   .sj_voice{padding:60px 0 70px;}
   .sj_core{padding:60px 0 80px;}
-  .sj_core_grid{width:auto;padding:0 24px;margin-top:40px;grid-template-columns:1fr;gap:24px;justify-items:center;}
+  .sj_core_grid{width:auto;padding:0 35px;margin-top:40px;grid-template-columns:1fr;gap:70px;justify-items:center;}
   .sj_core_grid .sj_reveal{width:100%;max-width:380px;}
   .sj_core_grid .sj_reveal:nth-child(even){transition-delay:0s;}
   .sj_core_grid img{width:100% !important;height:auto;}
-  .sj_core_grid .sj_reveal{transform:translateY(40px);}
   /* 탭 */
   .sj_tab{top:56px;}
   .sj_d1 li{width:auto;flex:1;}
