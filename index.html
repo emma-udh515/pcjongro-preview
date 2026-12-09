@@ -565,35 +565,50 @@ mark.chk:after{content:' [평촌 확인]';font-size:11px;color:#b8860b;font-weig
   /* 탭 */
   .sj_tab{top:56px;}
   .sj_d1 li{width:auto;flex:1;}
-  .sj_d1 a{height:52px;line-height:52px;font-size:15px;}
-  .sj_d2 ul{height:56px;justify-content:flex-start;overflow-x:auto;padding:0 10px;box-sizing:border-box;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .sj_d1 a{height:40px;line-height:40px;font-size:14px;}
+  .sj_d1 li.on a:after{height:2px;}
+  .sj_d2 ul{height:36px;gap:3px;justify-content:flex-start;overflow-x:auto;padding:0 10px;box-sizing:border-box;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
   .sj_d2 ul::-webkit-scrollbar{display:none;}
-  .sj_d2 a,.sj_d2 ul[data-g="3"] a{height:38px;line-height:38px;padding:0 14px;font-size:14px;border-radius:7px;}
+  .sj_d2 a,.sj_d2 ul[data-g="3"] a{height:28px;line-height:28px;padding:0 10px;font-size:12px;border-radius:5px;letter-spacing:-.5px;}
   /* 모집요강 */
   .sj_doc{padding:40px 0 70px;}
   .sj_doc_head{padding:0 0 24px;}
-  .sj_doc_head p{font-size:18px;margin-bottom:10px;}
-  .sj_doc_head h2{font-size:29px;letter-spacing:-1px;word-break:keep-all;}
+  .sj_doc_head p{font-size:14px;margin-bottom:8px;}
+  .sj_doc_head h2{font-size:26px;letter-spacing:-.8px;word-break:keep-all;}
   .sj_sec{padding-top:80px;margin-top:-40px;scroll-margin-top:110px;}
   .sj_doc_head + .sj_sec{padding-top:40px;margin-top:-40px;}
-  .sj_sec h3{font-size:22px;margin-bottom:16px;}
-  .sj_sec h4,.sj_dot,.sj_sq{font-size:18px !important;margin:28px 0 12px !important;}
+  .sj_sec h3{font-size:16px;margin-bottom:12px;}
+  .sj_sec h4,.sj_dot,.sj_sq{font-size:14px !important;margin:22px 0 10px !important;}
+  .sj_sec h4+p{font-size:12px;}
   .sj_tw{overflow-x:auto;-webkit-overflow-scrolling:touch;}
-  .sj_tbl{font-size:14px;line-height:1.55;}
-  .sj_tbl th,.sj_tbl td{padding:12px 10px;}
-  .sj_tbl tbody th{width:90px;}
-  .sj_sch,.sj_rf{min-width:640px;}
-  .sj_hours{min-width:720px;}
-  .sj_hours th,.sj_hours td{font-size:13px;padding:10px 2px;}
-  .sj_tt{min-width:560px;}
-  .sj_tt td{font-size:14px;padding:12px 6px;}
-  .sj_prog{min-width:520px;}
-  .sj_prog td{font-size:14px;padding:12px 6px;}
+  .sj_tbl{font-size:11px;line-height:1.6;}
+  .sj_tbl th,.sj_tbl td{padding:11px 10px;}
+  .sj_tbl th{padding:11px 5px;}
+  .sj_tbl tbody th{width:98px;}
+  .sj_sch,.sj_rf{min-width:0;}
+  .sj_sch col:nth-child(1){width:54px !important;}
+  .sj_sch col:nth-child(2){width:62px !important;}
+  .sj_sch col:nth-child(3){width:44px !important;}
+  .sj_sch td.g,.sj_sch td.p{padding:8px 3px;}
+  .sj_rf col:nth-child(1){width:92px !important;}
+  .sj_rf col:nth-child(2){width:84px !important;}
+  .sj_rf col:nth-child(3){width:auto !important;}
+  .sj_refund .sj_note{font-size:11px;}
+  .sj_rf td,.sj_rf td.g{font-size:11px;padding:8px 6px;}
+  .sj_rf td.g span{font-size:10px;}
+  .sj_sch td.p{font-size:12px;}
+  .sj_hours{min-width:0;}
+  .sj_hours th,.sj_hours td{font-size:11px;padding:8px 2px;}
+  .sj_tt{min-width:0;}
+  .sj_tt td{font-size:11px;padding:9px 4px;}
+  .sj_prog{min-width:0;}
+  .sj_prog td{font-size:11px;padding:9px 4px;}
   .sj_pills{width:100%;max-width:240px;gap:8px;}
-  .sj_pills span{font-size:13px;padding:7px 8px;white-space:normal;}
-  .sj_note,.sj_more{font-size:14px;padding:16px 16px;}
-  .sj_rule li p{font-size:13px;}
-  .sj_fold summary{font-size:13px;padding:7px 14px;}
+  .sj_pills span{font-size:11px;padding:5px 6px;white-space:normal;}
+  .sj_note,.sj_more{font-size:11px;padding:10px 12px;margin-top:14px;}
+  .sj_more_t{font-size:12px;}
+  .sj_rule li p{font-size:11px;}
+  .sj_fold summary{font-size:11px;padding:5px 12px;}
   .sj_sys{margin-top:30px;gap:16px;}
   .sj_sys_box{flex-direction:column;align-items:stretch;gap:14px;padding:22px 18px;border-width:2px;border-radius:14px;}
   .sj_sys_box .l{flex:none;}
