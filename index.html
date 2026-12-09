@@ -1,0 +1,1032 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>평촌종로 THE 소수정규반 상세페이지 시안</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><style>body{margin:0}a{text-decoration:none}</style></head><body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+<style>
+/* ===== 새 상단 (pj_) ===== */
+.pj_hd{position:sticky;top:0;z-index:3000;background:#fff;border-bottom:1px solid #e5e5e5;font-family:'Noto Sans KR',sans-serif;}
+.pj_hd_in{position:relative;width:1280px;height:70px;margin:0 auto;display:flex;align-items:center;}
+.pj_logo{flex:0 0 auto;margin-right:60px;}
+.pj_logo img{height:26px;width:auto;vertical-align:middle;display:block;}
+.pj_gnb{flex:1 1 auto;height:70px;}
+.pj_gnb>ul{display:flex;height:70px;margin:0;padding:0;list-style:none;}
+.pj_gnb>ul>li{position:relative;}
+.pj_gnb>ul>li>a{display:block;padding:0 22px;height:70px;line-height:70px;font-size:15px;font-weight:500;color:#111;letter-spacing:-.3px;white-space:nowrap;transition:color .2s;}
+.pj_gnb>ul>li>a:after{content:'';position:absolute;left:22px;right:22px;bottom:0;height:3px;background:#13b06f;transform:scaleX(0);transition:transform .25s;}
+.pj_gnb>ul>li:hover>a{color:#13b06f;}
+.pj_gnb>ul>li:hover>a:after{transform:scaleX(1);}
+.pj_sub{display:none;position:absolute;left:50%;top:70px;transform:translateX(-50%);min-width:180px;padding:14px 0;margin:0;list-style:none;background:#fff;border:1px solid #e5e5e5;border-top:0;border-radius:0 0 10px 10px;box-shadow:0 10px 20px rgba(0,0,0,.08);}
+.pj_gnb>ul>li:hover .pj_sub{display:block;}
+.pj_sub li a{display:block;padding:8px 22px;font-size:14px;color:#555;white-space:nowrap;}
+.pj_sub li a:hover{color:#13b06f;background:#f6faf8;}
+.pj_rec{color:#e60012;font-weight:700;}
+.pj_allbtn{flex:0 0 auto;width:40px;height:40px;border:0;background:none;cursor:pointer;padding:8px;}
+.pj_allbtn span{display:block;height:2px;background:#111;margin:5px 0;border-radius:1px;}
+
+/* 공지 띠 */
+.pj_notice{background:#000;color:#fff;font-family:'Noto Sans KR',sans-serif;}
+.pj_notice_in{position:relative;width:1280px;height:44px;margin:0 auto;display:flex;align-items:center;}
+.pj_bell{display:inline-flex;margin-right:12px;transform-origin:50% 15%;animation:pjRing 2.4s ease-in-out infinite;}
+@keyframes pjRing{0%,60%,100%{transform:rotate(0)}65%{transform:rotate(14deg)}72%{transform:rotate(-12deg)}79%{transform:rotate(8deg)}86%{transform:rotate(-5deg)}}
+@media (prefers-reduced-motion:reduce){.pj_bell{animation:none}}
+.pj_notice_roll{flex:1;height:44px;overflow:hidden;position:relative;}
+.pj_notice_roll ul{margin:0;padding:0;list-style:none;transition:transform .5s;}
+.pj_notice_roll li{height:44px;line-height:44px;}
+.pj_notice_roll a{color:#fff;font-size:14px;font-weight:500;}
+.pj_notice_btn{color:#fff;font-size:13px;margin-right:18px;}
+.pj_notice_close{width:24px;height:24px;border:0;background:none;color:#fff;font-size:20px;line-height:20px;cursor:pointer;padding:0;}
+
+/* 전체메뉴 */
+.pj_all_bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:4000;}
+.pj_all{position:fixed;top:0;right:0;width:520px;max-width:100%;height:100%;background:#fff;z-index:4001;transform:translateX(100%);transition:transform .35s ease;overflow-y:auto;font-family:'Noto Sans KR',sans-serif;}
+.pj_all.on{transform:translateX(0);}
+.pj_all_top{display:flex;align-items:center;justify-content:space-between;height:80px;padding:0 30px;border-bottom:1px solid #e5e5e5;}
+.pj_all_top img{height:24px;}
+.pj_all_close{width:40px;height:40px;border:0;background:none;font-size:30px;cursor:pointer;color:#111;}
+.pj_all_list{padding:10px 30px 40px;}
+.pj_all_box{padding:22px 0;border-bottom:1px solid #eee;display:flex;}
+.pj_all_box h3{flex:0 0 140px;margin:0;font-size:18px;font-weight:700;color:#111;}
+.pj_all_box ul{flex:1;margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;}
+.pj_all_box li{width:50%;margin-bottom:10px;}
+.pj_all_box li a{font-size:14px;color:#555;}
+.pj_all_box li a:hover{color:#13b06f;}
+
+/* 오른쪽 퀵메뉴 */
+.pj_quick{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-index:2900;width:84px;background:#fff;border:1px solid #e1e1e1;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.08);overflow:hidden;font-family:'Noto Sans KR',sans-serif;}
+.pj_quick a{display:block;padding:14px 4px 12px;text-align:center;border-bottom:1px solid #eee;font-size:11px;color:#333;letter-spacing:-.5px;}
+.pj_quick a:last-child{border-bottom:0;}
+.pj_quick a:hover{background:#f6faf8;}
+.pj_quick i{display:block;width:32px;height:32px;margin:0 auto 6px;border-radius:8px;font-style:normal;color:#fff;font-size:15px;line-height:32px;font-weight:700;}
+.pj_quick .q_tel i{background:#13b06f;}
+.pj_quick .q_consult i{background:#e8453c;}
+.pj_quick .q_map i{background:#3b6fd8;}
+.pj_quick .q_blog i{background:#03c75a;}
+.pj_quick .q_top{background:#111;color:#fff;cursor:pointer;}
+.pj_quick .q_top:hover{background:#333;}
+
+/* 기존 페이지 호환: 예전 헤더는 absolute 였으므로 여백 정리 */
+.all_wrap{min-width:1300px;}
+
+/* ===== 모바일 (화면 폭 900px 이하) ===== */
+@media (max-width:900px){
+  .all_wrap{min-width:0 !important;}
+  .pj_hd_in{width:auto;height:56px;padding:0 12px 0 16px;justify-content:space-between;}
+  .pj_logo{margin-right:0;}
+  .pj_logo img{height:22px;}
+  .pj_gnb{display:none;}
+  .pj_notice_in{width:auto;height:40px;padding:0 10px 0 14px;}
+  .pj_notice_roll,.pj_notice_roll li{height:40px;line-height:40px;}
+  .pj_notice_roll a{font-size:12.5px;white-space:nowrap;}
+  .pj_notice_btn{display:none;}
+  .pj_bell{margin-right:8px;}
+  .pj_all{width:100%;}
+  .pj_all_top{height:60px;padding:0 18px;}
+  .pj_all_list{padding:6px 18px 30px;}
+  .pj_all_box{display:block;padding:16px 0;}
+  .pj_all_box h3{margin-bottom:10px;font-size:16px;}
+  .pj_quick{top:auto;bottom:0;right:0;left:0;transform:none;width:auto;display:flex;border-radius:0;border:0;border-top:1px solid #e1e1e1;}
+  .pj_quick a{flex:1;border-bottom:0;border-right:1px solid #eee;padding:8px 2px 6px;font-size:10.5px;}
+  .pj_quick i{width:26px;height:26px;line-height:26px;font-size:13px;margin-bottom:3px;}
+  .pj_quick .q_top{display:flex;align-items:center;justify-content:center;}
+  body{padding-bottom:64px;}
+}
+</style>
+
+<header class="pj_hd">
+    <div class="pj_hd_in">
+        <h1 class="pj_logo"><a href="/"><img src="logo_thejongro_pc.png" alt="평촌종로학원"></a></h1>
+        <nav class="pj_gnb">
+            <ul>
+                                <li>
+                    <a href="/sub01-01.php">학원안내</a>
+                    <ul class="pj_sub">
+                                                <li><a href="/sub01-01.php">학원소개</a></li>
+                                                <li><a href="/teacher_list.php">강사진 소개</a></li>
+                                                <li><a href="/bbs/board.php?bo_table=Facilities">시설안내</a></li>
+                                                <li><a href="/bbs/board.php?bo_table=bus">셔틀버스운행노선</a></li>
+                                                <li><a href="/sub01-02.php">오시는길</a></li>
+                                            </ul>
+                </li>
+                                <li>
+                    <a href="/sub02-07.php">학습 시스템</a>
+                    <ul class="pj_sub">
+                                                <li><a href="/sub02-09.php">종로학원의 차원이 다른 학습계획</a></li>
+                                                <li><a href="/sub02-10.php">PT total 담임제</a></li>
+                                                <li><a href="/sub02-11.php">수학책임담임제</a></li>
+                                                <li><a href="/sub02-12.php">위플:같이의 가치</a></li>
+                                                <li><a href="/sub02-13.php">연간 학습 프로그램</a></li>
+                                                <li><a href="/sub02-07.php">1:1맞춤 시간표</a></li>
+                                                <li><a href="/sub02-08.php">재원생SPECIAL</a></li>
+                                            </ul>
+                </li>
+                                <li>
+                    <a href="/sub02-1401.php">학습콘텐츠</a>
+                    <ul class="pj_sub">
+                                                <li><a href="/sub02-1401.php">수학 PACKAGE</a></li>
+                                                <li><a href="/sub02-1402.php">한수 the모의고사</a></li>
+                                                <li><a href="/sub02-1403.php">더프 전국 모의고사</a></li>
+                                                <li><a href="/sub02-1404.php">이감 국어 모의고사</a></li>
+                                                <li><a href="/sub02-1405.php">종결:더 강한 콘텐츠</a></li>
+                                            </ul>
+                </li>
+                                <li>
+                    <a href="/nsu12.php">입학안내</a>
+                    <ul class="pj_sub">
+                                                <li><a href="/nsu12.php">THE 소수정규반 <b class="pj_rec">(모집중)</b></a></li>
+                                            </ul>
+                </li>
+                                <li>
+                    <a href="/bbs/board.php?bo_table=department">고등부</a>
+                    <ul class="pj_sub">
+                                                <li><a href="/teacher_list.php?q=h">강사진 소개</a></li>
+                                                <li><a href="/winter27.php">2027 윈터스쿨 <b class="pj_rec">(모집중)</b></a></li>
+                                                <li><a href="/bbs/board.php?bo_table=department">고등부 단과</a></li>
+                                                <li><a href="/sj.php">고3 정시올케어반</a></li>
+                                                <li><a href="/se.php">약술형논술</a></li>
+                                            </ul>
+                </li>
+                                <li>
+                    <a href="/bbs/board.php?bo_table=entrance">대입결과</a>
+                    <ul class="pj_sub">
+                                                <li><a href="/bbs/board.php?bo_table=entrance">대입합격자현황</a></li>
+                                                <li><a href="/sub04-02.php">성적 향상 사례</a></li>
+                                                <li><a href="/bbs/board.php?bo_table=successful">합격자 수기</a></li>
+                                                <li><a href="/bbs/board.php?bo_table=successful02">성적향상스토리</a></li>
+                                            </ul>
+                </li>
+                                <li>
+                    <a href="/bbs/board.php?bo_table=Admissions">입시센터/설명회</a>
+                    <ul class="pj_sub">
+                                                <li><a href="/bbs/board.php?bo_table=Admissions">입시 설명회</a></li>
+                                                <li><a href="/sub05-02.php">대입전형일정</a></li>
+                                                <li><a href="/bbs/p_press.php">입시소식</a></li>
+                                                <li><a href="/bbs/p_analysis.php">입시분석 연구소</a></li>
+                                            </ul>
+                </li>
+                                <li>
+                    <a href="/bbs/board.php?bo_table=Notice">학원생활</a>
+                    <ul class="pj_sub">
+                                                <li><a href="/bbs/board.php?bo_table=menu">주간식단표</a></li>
+                                                <li><a href="/bbs/board.php?bo_table=news">종로 TODAY</a></li>
+                                                <li><a href="/sub05-03.php">2025 모의고사 일정</a></li>
+                                                <li><a href="/bbs/board.php?bo_table=schedule">월간 학사일정</a></li>
+                                            </ul>
+                </li>
+                            </ul>
+        </nav>
+        <button type="button" class="pj_allbtn" aria-label="전체메뉴 열기"><span></span><span></span><span></span></button>
+    </div>
+</header>
+
+<div class="pj_notice" id="pj_notice">
+    <div class="pj_notice_in">
+        <span class="pj_bell" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><defs><linearGradient id="pjBellG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset="1" stop-color="#e9b44c"/></linearGradient></defs><path d="M12 3.2c-.9 0-1.6.7-1.6 1.6v.5C7.3 6.1 5.4 8.8 5.4 12v4.3L3.6 18.6c-.4.5 0 1.2.6 1.2h15.6c.6 0 1-.7.6-1.2l-1.8-2.3V12c0-3.2-1.9-5.9-5-6.7v-.5c0-.9-.7-1.6-1.6-1.6z" fill="url(#pjBellG)"/><path d="M9.6 20.8a2.4 2.4 0 0 0 4.8 0z" fill="#e9b44c"/><circle cx="19.5" cy="6" r="5.2" fill="#e60012" stroke="#000" stroke-width="1"/><rect x="18.8" y="2.9" width="1.4" height="4" rx=".7" fill="#fff"/><circle cx="19.5" cy="8.8" r=".85" fill="#fff"/></svg></span>
+        <div class="pj_notice_roll">
+            <ul>
+                                <li><a href="/winter27.php">2027 윈터스쿨 모집 접수 중 · 1월 4일(월) 개강</a></li>
+                                <li><a href="/nsu12.php">THE 소수정규반 소수정예 24명 · 1월 4일(월) 개강</a></li>
+                            </ul>
+        </div>
+        <a class="pj_notice_btn" href="/bbs/board.php?bo_table=Admissions">설명회 보기</a>
+        <button type="button" class="pj_notice_close" aria-label="공지 닫기">&times;</button>
+    </div>
+</div>
+
+<div class="pj_all_bg"></div>
+<div class="pj_all" aria-hidden="true">
+    <div class="pj_all_top">
+        <img src="logo_thejongro_pc.png" alt="">
+        <button type="button" class="pj_all_close" aria-label="전체메뉴 닫기">&times;</button>
+    </div>
+    <div class="pj_all_list">
+                <div class="pj_all_box">
+            <h3>학원안내</h3>
+            <ul>
+                                <li><a href="/sub01-01.php">학원소개</a></li>
+                                <li><a href="/teacher_list.php">강사진 소개</a></li>
+                                <li><a href="/bbs/board.php?bo_table=Facilities">시설안내</a></li>
+                                <li><a href="/bbs/board.php?bo_table=bus">셔틀버스운행노선</a></li>
+                                <li><a href="/sub01-02.php">오시는길</a></li>
+                            </ul>
+        </div>
+                <div class="pj_all_box">
+            <h3>학습 시스템</h3>
+            <ul>
+                                <li><a href="/sub02-09.php">종로학원의 차원이 다른 학습계획</a></li>
+                                <li><a href="/sub02-10.php">PT total 담임제</a></li>
+                                <li><a href="/sub02-11.php">수학책임담임제</a></li>
+                                <li><a href="/sub02-12.php">위플:같이의 가치</a></li>
+                                <li><a href="/sub02-13.php">연간 학습 프로그램</a></li>
+                                <li><a href="/sub02-07.php">1:1맞춤 시간표</a></li>
+                                <li><a href="/sub02-08.php">재원생SPECIAL</a></li>
+                            </ul>
+        </div>
+                <div class="pj_all_box">
+            <h3>학습콘텐츠</h3>
+            <ul>
+                                <li><a href="/sub02-1401.php">수학 PACKAGE</a></li>
+                                <li><a href="/sub02-1402.php">한수 the모의고사</a></li>
+                                <li><a href="/sub02-1403.php">더프 전국 모의고사</a></li>
+                                <li><a href="/sub02-1404.php">이감 국어 모의고사</a></li>
+                                <li><a href="/sub02-1405.php">종결:더 강한 콘텐츠</a></li>
+                            </ul>
+        </div>
+                <div class="pj_all_box">
+            <h3>입학안내</h3>
+            <ul>
+                                <li><a href="/nsu12.php">THE 소수정규반 <b class="pj_rec">(모집중)</b></a></li>
+                            </ul>
+        </div>
+                <div class="pj_all_box">
+            <h3>고등부</h3>
+            <ul>
+                                <li><a href="/teacher_list.php?q=h">강사진 소개</a></li>
+                                <li><a href="/winter27.php">2027 윈터스쿨 <b class="pj_rec">(모집중)</b></a></li>
+                                <li><a href="/bbs/board.php?bo_table=department">고등부 단과</a></li>
+                                <li><a href="/sj.php">고3 정시올케어반</a></li>
+                                <li><a href="/se.php">약술형논술</a></li>
+                            </ul>
+        </div>
+                <div class="pj_all_box">
+            <h3>대입결과</h3>
+            <ul>
+                                <li><a href="/bbs/board.php?bo_table=entrance">대입합격자현황</a></li>
+                                <li><a href="/sub04-02.php">성적 향상 사례</a></li>
+                                <li><a href="/bbs/board.php?bo_table=successful">합격자 수기</a></li>
+                                <li><a href="/bbs/board.php?bo_table=successful02">성적향상스토리</a></li>
+                            </ul>
+        </div>
+                <div class="pj_all_box">
+            <h3>입시센터/설명회</h3>
+            <ul>
+                                <li><a href="/bbs/board.php?bo_table=Admissions">입시 설명회</a></li>
+                                <li><a href="/sub05-02.php">대입전형일정</a></li>
+                                <li><a href="/bbs/p_press.php">입시소식</a></li>
+                                <li><a href="/bbs/p_analysis.php">입시분석 연구소</a></li>
+                            </ul>
+        </div>
+                <div class="pj_all_box">
+            <h3>학원생활</h3>
+            <ul>
+                                <li><a href="/bbs/board.php?bo_table=menu">주간식단표</a></li>
+                                <li><a href="/bbs/board.php?bo_table=news">종로 TODAY</a></li>
+                                <li><a href="/sub05-03.php">2025 모의고사 일정</a></li>
+                                <li><a href="/bbs/board.php?bo_table=schedule">월간 학사일정</a></li>
+                            </ul>
+        </div>
+            </div>
+</div>
+
+<div class="pj_quick">
+        <a class="q_tel" href="tel:031-386-1881"><i>☎</i>031-386-1881</a>
+        <a class="q_map" href="/sub01-02.php"><i>⌖</i>오시는길</a>
+        <a class="q_blog" href="https://blog.naver.com/psjongro" target="_blank" rel="noopener"><i>b</i>네이버블로그</a>
+        <a class="q_top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">TOP</a>
+</div>
+
+<script>
+(function(){
+    // 전체메뉴
+    var all = document.querySelector('.pj_all'), bg = document.querySelector('.pj_all_bg');
+    function openAll(){ all.classList.add('on'); bg.style.display='block'; }
+    function closeAll(){ all.classList.remove('on'); bg.style.display='none'; }
+    document.querySelector('.pj_allbtn').addEventListener('click', openAll);
+    document.querySelector('.pj_all_close').addEventListener('click', closeAll);
+    bg.addEventListener('click', closeAll);
+
+    // 공지 띠: 롤링 + 오늘 하루 닫기
+    var nb = document.getElementById('pj_notice');
+    if(nb){
+        try{ if(localStorage.getItem('pj_notice_off') === new Date().toDateString()) nb.style.display='none'; }catch(e){}
+        nb.querySelector('.pj_notice_close').addEventListener('click', function(){
+            nb.style.display='none';
+            try{ localStorage.setItem('pj_notice_off', new Date().toDateString()); }catch(e){}
+        });
+        var ul = nb.querySelector('.pj_notice_roll ul'), n = ul.children.length, i = 0;
+        if(n > 1){ setInterval(function(){ i = (i+1) % n; ul.style.transform = 'translateY(' + (-44*i) + 'px)'; }, 3500); }
+    }
+})();
+</script>
+
+<div class="all_wrap">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@900&display=swap');
+@font-face{font-family:'Paperozi';src:url('Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-display:swap;}
+.sj{font-family:'Noto Sans KR',sans-serif;color:#111;}
+.sj img.sj_img{display:block;max-width:100%;height:auto;margin:0 auto;}
+.sj_in{width:870px;margin:0 auto;}
+.sj_ph{margin:0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:repeating-linear-gradient(135deg,#1a1c26 0 14px,#20222e 14px 28px);border:2px dashed #4a4e63;border-radius:8px;color:#c9cbe0;text-align:center;max-width:100%;}
+.sj_ph.light{background:repeating-linear-gradient(135deg,#eceef2 0 14px,#f4f5f8 14px 28px);border-color:#c3c7d2;color:#5b6070;}
+.sj_ph b{font-size:20px;font-weight:700;}
+.sj_ph span{font-size:13px;opacity:.8;}
+.sj_yt{width:790px;aspect-ratio:16/9;margin:30px auto 0;border-radius:12px;overflow:hidden;background:#000;}
+.sj_yt iframe{width:100%;height:100%;border:0;}
+
+/* 1. 메인 비주얼 */
+.sj_hero{background:#0c0d16;}
+.sj_hero_box{position:relative;width:870px;height:870px;margin:0 auto;overflow:hidden;}
+.sj_hero_box img{display:block;}
+.sj_hero_24{position:absolute;left:430px;top:420px;width:420px;height:425px;animation:sjUp 1.3s cubic-bezier(.2,.8,.2,1) .3s both;}
+@keyframes sjUp{from{transform:translateY(160px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.sj_hero_24{animation:none}}
+.sj_hero_btn{position:absolute;left:60px;top:545px;width:345px;height:75px;border-radius:38px;}
+
+/* 2. 더 소수 / 더 깊이 / 더 종로 */
+.sj_story{background:#000;padding:40px 0 60px;}
+.sj_story .sj_reveal{margin-bottom:40px;}
+.sj_reveal{opacity:0;transform:translateY(50px);transition:opacity .9s ease,transform .9s ease;}
+.sj_reveal.on{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){.sj_reveal{opacity:1;transform:none;transition:none;}}
+/* ② 고정 화면 + 이미지 교체 */
+.sj_pin{position:relative;height:300vh;background:#0c0d16;}
+.sj_pin_in{position:sticky;top:70px;height:calc(100vh - 70px);display:flex;align-items:center;justify-content:center;overflow:hidden;background:#0c0d16;}
+.sj_pin_stage{position:relative;width:870px;height:976px;flex:none;transform-origin:center center;}
+.sj_pin_layer{position:absolute;inset:0;opacity:0;transition:opacity .6s ease;}
+.sj_pin_layer.on{opacity:1;}
+.sj_pin_layer img{display:block;width:870px;height:976px;}
+/* (이미지가 없을 때 임시로 보이는 코드 버전) */
+.sj_story_head{width:870px;padding:40px 50px 0;box-sizing:border-box;color:#fff;}
+.sj_story_head p{margin:0;font-family:'Paperozi','Noto Sans KR',sans-serif;font-size:26px;letter-spacing:-.5px;}
+.sj_story_head h2{margin:6px 0 0;font-family:'Paperozi','Noto Sans KR',sans-serif;font-size:56px;font-weight:700;line-height:1.2;letter-spacing:-2px;}
+.sj_story_head em{font-style:normal;color:#f0201a;}
+.sj_word{position:absolute;left:0;right:0;top:330px;text-align:center;color:#fff;}
+.sj_word strong{display:block;font-family:'Paperozi','Noto Sans KR',sans-serif;font-size:190px;font-weight:700;line-height:1;letter-spacing:-6px;white-space:nowrap;}
+.sj_word .w{color:#fff;display:inline-block;transform:skewY(-3deg);}
+.sj_word .g{position:relative;display:inline-block;-webkit-background-clip:text;background-clip:text;color:transparent;}
+.sj_word .g.c1{background-image:linear-gradient(180deg,#ffd36b 0%,#f29a1e 45%,#c9580c 100%);}
+.sj_word .g.c2{background-image:linear-gradient(180deg,#ff6b4a 0%,#e0180f 50%,#8f0905 100%);}
+.sj_word .spark{position:absolute;right:-6px;top:-18px;width:90px;height:90px;background:radial-gradient(circle,#fff 0 3px,rgba(255,214,120,.9) 5px,rgba(255,160,40,.35) 18px,transparent 45px);}
+.sj_word .spark:before,.sj_word .spark:after{content:'';position:absolute;left:50%;top:50%;width:90px;height:2px;margin:-1px 0 0 -45px;background:linear-gradient(90deg,transparent,#fff4c8,transparent);}
+.sj_word .spark:after{transform:rotate(90deg);}
+.sj_word p{margin:28px 0 0;font-size:40px;font-weight:400;letter-spacing:-1px;}
+/* 3~6 이미지 섹션 */
+.sj_compare{background:linear-gradient(#fff,#eaeaea);padding:80px 0;}
+.sj_result{background:#000;padding:0;}
+.sj_result_box{position:relative;width:100%;height:870px;margin:0 auto;overflow:hidden;background:#1c2420;}
+.sj_result_video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.sj_result_overlay{position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.6) 0%,rgba(0,0,0,.75) 100%);}
+.sj_result_title{position:relative;width:870px;margin:0 auto;}
+.sj_result_title .sj_ph{background:transparent;}
+.sj_diffwrap{position:relative;overflow:hidden;overflow:clip;background:#f2f2f2;padding:110px 0 0;}
+.sj_diff_bgimg{position:absolute;left:50%;top:0;width:1920px;max-width:none;margin-left:-960px;pointer-events:none;}
+.sj_bg24{position:absolute;left:50%;top:40px;width:700px;height:1000px;margin-left:120px;opacity:.9;pointer-events:none;}
+.sj_diff_in{position:relative;width:870px;margin:0 auto;}
+.sj_diff_in > .sj_reveal > img{display:block;}
+.sj_diff_txt{padding-left:40px;}
+.sj_diff_txt p{margin:0 0 14px;font-size:26px;font-weight:500;color:#666;letter-spacing:-.8px;}
+.sj_diff_txt h2{margin:0;font-family:'Noto Serif KR',serif;font-size:60px;font-weight:900;line-height:1.28;letter-spacing:-2.5px;color:#111;}
+.sj_diff_txt h2 em{font-style:normal;color:#d2001a;}
+.sj_diff_in .sj_yt{width:790px;margin:20px auto 0;}
+.sj_points{position:relative;width:780px;margin:0 auto;padding:80px 0 150px;}
+.sj_stack{position:sticky;top:70px;margin:0 0 40px;border-radius:25px;overflow:hidden;}
+.sj_stack:last-child{margin-bottom:0;}
+.sj_stack img,.sj_stack .sj_ph{display:block;}
+.sj_voice{position:relative;overflow:hidden;background:#000;padding:110px 0 120px;}
+.sj_voice_video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.sj_voice_in{position:relative;width:870px;margin:0 auto;}
+.sj_voice_in .sj_yt{width:790px;margin:40px auto 0;}
+.sj_core{position:relative;overflow:hidden;overflow:clip;background:#efefef;padding:110px 0 140px;}
+.sj_core_bgimg{position:absolute;left:50%;top:0;width:1920px;max-width:none;margin-left:-960px;pointer-events:none;}
+.sj_core_in{position:relative;width:870px;margin:0 auto;}
+.sj_core_in .sj_yt{width:790px;margin:40px auto 0;}
+.sj_core_grid{position:relative;width:790px;margin:60px auto 0;display:grid;grid-template-columns:repeat(2,380px);gap:60px 30px;justify-content:center;}
+.sj_core_grid .sj_reveal{transform:translateY(90px);}
+.sj_core_grid .sj_reveal.on{transform:none;}
+.sj_core_grid .sj_reveal:nth-child(even){transition-delay:.15s;}
+.sj_core_grid .sj_reveal:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;}
+.sj_core_grid .sj_ph,.sj_core_grid img{width:380px !important;}
+
+/* 탭 (본원 2단 메뉴와 동일) */
+.sj_tab{position:sticky;top:70px;z-index:50;}
+.sj_d1{background:linear-gradient(110deg,#111827 0%,#202e46 100%);border-bottom:1px solid rgba(255,255,255,.08);}
+.sj_d1 ul,.sj_d2 ul{display:flex;justify-content:center;margin:0 auto;padding:0;list-style:none;width:1200px;max-width:100%;}
+.sj_d1 li{width:174px;}
+.sj_d1 a{position:relative;display:block;height:70px;line-height:70px;text-align:center;font-size:20px;font-weight:500;color:#a0aaba;transition:color .2s,background .2s;}
+.sj_d1 li.on a{color:#fff;font-weight:700;background:rgba(255,255,255,.06);}
+.sj_d1 li.on a:after{content:"";position:absolute;left:50%;bottom:0;width:62%;height:3px;margin-left:-31%;background:#e85b6a;}
+.sj_d1 a:hover{color:#fff;}
+.sj_d2{background:#f0f2f5;border-bottom:1px solid #e7e9ed;}
+.sj_d2 ul{display:none;align-items:center;height:70px;gap:5px;}
+.sj_d2 ul.on{display:flex;}
+.sj_d2 a{display:block;height:46px;line-height:46px;padding:0 40px;border-radius:9px;font-size:18px;font-weight:500;color:#424b5b;white-space:nowrap;transition:background .2s,color .2s;}
+.sj_d2 ul[data-g="3"] a{padding:0 18px;font-size:16px;}
+.sj_d2 li.on a,.sj_d2 a:hover{background:#1b2638;color:#fff;font-weight:700;box-shadow:0 4px 12px rgba(20,30,48,.16);}
+
+/* 모집요강 본문 */
+@font-face{font-family:'Cafe24 Danjunghae';src:url('Cafe24Danjunghae.woff2') format('woff2');font-weight:normal;font-display:swap;}
+@font-face{font-family:'Paperozi';src:url('Paperlogy-6SemiBold.woff2') format('woff2');font-weight:600;font-display:swap;}
+.sj_doc{padding:80px 0 120px;background:#fff;}
+.sj_doc .sj_in{width:870px;}
+.sj_doc_head{padding:10px 0 45px;}
+.sj_doc_head p{margin:0 0 20px;font-family:'Paperozi','Noto Sans KR',sans-serif;font-size:28px;font-weight:600;line-height:1.3;letter-spacing:-1.5px;color:#666;}
+.sj_doc_head h2{margin:0;font-family:'Cafe24 Danjunghae','Noto Sans KR',sans-serif;font-size:72px;font-weight:normal;line-height:1.12;letter-spacing:-2px;color:#000;}
+.sj_doc_head h2 em{font-style:normal;color:#c90000;}
+.sj_sec{padding-top:110px;margin-top:-50px;scroll-margin-top:150px;}   /* 고정 탭 높이만큼 앵커 보정 */
+.sj_doc_head + .sj_sec{padding-top:60px;margin-top:-60px;}
+.sj_sec h3{margin:0 0 30px;font-size:30px;font-weight:800;line-height:1.4;letter-spacing:-1px;color:#222;}
+.sj_sec h3 b{color:#555;font-weight:400;margin-right:8px;}
+.sj_sec h4{margin:40px 0 14px;font-size:21px;font-weight:700;color:#222;}
+.sj_sec h4+p{margin:-6px 0 14px;font-size:16px;color:#666;}
+.sj_tbl{width:100%;border-collapse:separate;border-spacing:0;border:1px solid #ddd;border-radius:6px;overflow:hidden;font-size:18px;line-height:1.67;}
+.sj_tbl th,.sj_tbl td{padding:24px 30px;vertical-align:middle;border-bottom:1px solid #e6e6e6;}
+.sj_tbl tr:last-child > th,.sj_tbl tr:last-child > td{border-bottom:0;}
+.sj_tbl th{background:#111;color:#fff;font-weight:500;text-align:center;padding:15px;border-bottom-color:rgba(255,255,255,.12);}
+.sj_tbl tbody th{width:190px;}
+.sj_tbl thead th{border-right:1px solid rgba(255,255,255,.12);}
+.sj_tbl td{color:#333;font-weight:600;background:#fff;border-left:1px solid #e6e6e6;}
+.sj_tbl tbody th + td{border-left:0;}
+.sj_tbl.center td{text-align:center;}
+.sj_tbl_s{font-size:15px;line-height:1.4;}
+.sj_tbl_s th,.sj_tbl_s td{padding:12px 6px;}
+.sj_sch{font-size:16px;line-height:1.55;table-layout:fixed;}
+.sj_sch th,.sj_sch td{padding:14px 20px;}
+.sj_sch td.g,.sj_sch td.p{padding:14px 8px;}
+.sj_sch thead th{line-height:1.4;}
+.sj_sch tbody th{width:auto;border-bottom-color:rgba(255,255,255,.18);}
+.sj_sch td{font-weight:500;border-left:1px solid #e6e6e6;}
+.sj_sch td.g{background:#f3f4f6;font-weight:700;text-align:center;color:#222;}
+.sj_sch td.p{background:#f3f4f6;font-weight:800;text-align:center;color:#111;font-size:18px;}
+.sj_sch tbody tr:last-child td{border-bottom:0;}
+.sj_sch td{border-bottom:1px solid #e1e4e8 !important;border-left:1px solid #e1e4e8 !important;}
+.sj_sch tbody th + td{border-left:0 !important;}
+.sj_sch tbody tr:last-child td{border-bottom:0 !important;}
+.sj_more{margin:25px 0 0;padding:24px 28px 18px;background:#f7f7f7;border-radius:4px;font-size:16px;color:#555;line-height:1.75;}
+.sj_more_t{margin:0 0 10px;font-size:17px;font-weight:700;color:#222;}
+.sj_more_t i{font-style:normal;color:#d2001a;}
+.sj_rule{margin:0;padding-left:22px;}
+.sj_rule li{margin-bottom:6px;}
+.sj_rule li p{margin:4px 0 0;font-size:15px;color:#666;}
+.sj_fold summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin:6px 0 4px;padding:8px 18px;border:1px solid #cfd3d9;border-radius:20px;background:#fff;font-size:14px;font-weight:700;color:#333;}
+.sj_fold summary::-webkit-details-marker{display:none;}
+.sj_fold summary:after{content:'▾';font-size:12px;}
+.sj_fold[open] summary:after{content:'▴';}
+.sj_fold .c,.sj_fold[open] .o{display:none;}
+.sj_fold[open] .c{display:inline;}
+.sj_fold[open] summary{order:2;}
+.sj_fold[open]{display:flex;flex-direction:column;align-items:flex-start;}
+.sj_fold[open] .sj_rule{margin-top:6px;}
+.sj_refund{margin:14px 0 4px;}
+.sj_refund[open]{display:block;}
+.sj_refund_in{margin-top:14px;}
+.sj_refund .sj_note{margin:8px 0 0;padding:0 2px;background:none;border-radius:0;font-size:14px;line-height:1.7;}
+.sj_refund .sj_more_t small{font-size:13px;font-weight:500;color:#888;}
+.sj_rf td{font-size:15px;}
+.sj_rf td.g{font-size:15px;line-height:1.5;padding:14px 12px;}
+.sj_rf td.g span{font-weight:500;color:#666;font-size:14px;}
+.sj_rf thead th{border-right:1px solid rgba(255,255,255,.12);}
+.sj_dot{margin:40px 0 18px !important;font-size:24px !important;font-weight:800 !important;letter-spacing:-.8px;}
+.sj_dot:before{content:'· ';}
+.sj_red th{background:#660000 !important;border-right:1px solid rgba(0,0,0,.25);border-bottom:1px solid rgba(0,0,0,.25) !important;font-weight:600;}
+.sj_red td{text-align:center;font-weight:500;border-left:1px solid #e6e6e6;}
+.sj_hours{table-layout:fixed;font-size:16px;line-height:1.35;}
+.sj_hours th{padding:12px 4px;font-size:16px;}
+.sj_hours td{padding:22px 4px;font-size:17px;}
+.sj_hours td.k{background:#f8f8f8;font-weight:500;}
+.sj_hours td.v{padding:14px 2px;line-height:1.3;}
+.sj_hours td{border-bottom:1px solid #e6e6e6 !important;}
+.sj_hours tbody tr:last-child td{border-bottom:0 !important;}
+.sj_hours tbody tr:first-child td:first-child,.sj_hours tbody tr:nth-child(2) td:first-child{border-left:0;}
+.sj_prog td{padding:22px 10px;font-size:18px;font-weight:500;}
+.sj_prog tbody td:first-child{border-left:0;}
+.sj_sq{margin:40px 0 18px !important;font-size:26px !important;font-weight:800 !important;letter-spacing:-.8px;}
+.sj_sq:before{content:'';display:inline-block;width:8px;height:8px;background:#111;margin:0 12px 0 2px;vertical-align:middle;position:relative;top:-3px;}
+.sj_tt{table-layout:fixed;font-size:18px;line-height:1.6;}
+.sj_tt td{text-align:center;padding:18px 12px;font-weight:600;color:#222;border-bottom:1px solid #e6e6e6 !important;}
+.sj_tt tbody tr:last-child td{border-bottom:0 !important;}
+.sj_tt td.k{background:#f8f8f8;font-weight:500;border-left:0;}
+.sj_tt td.s{padding:12px;}
+.sj_tt td.t{font-weight:700;}
+.sj_we tbody th{background:#f8f8f8;color:#222;font-weight:500;width:auto;border-bottom:1px solid #e6e6e6;}
+.sj_we tbody th + td{border-left:1px solid #e6e6e6;}
+.sj_we td{font-size:16px;}
+.sj_pills{display:inline-flex;width:330px;max-width:100%;flex-direction:column;align-items:center;gap:12px;line-height:1.4;}
+.sj_pills span{display:block;align-self:stretch;padding:9px 24px;border-radius:5px;color:#fff;font-size:18px;font-weight:700;letter-spacing:-.5px;white-space:nowrap;}
+.sj_pills .c1{background:#4a7fa8;}
+.sj_pills .c2{background:#43a8b2;}
+.sj_pills .c3{background:#c9a65c;}
+.sj_pills .c4{background:#c25b5b;}
+.sj_pills .c5{background:#7b57d6;}
+.sj_sys{margin-top:50px;display:flex;flex-direction:column;gap:30px;}
+.sj_sys_box{display:flex;align-items:center;gap:36px;padding:40px 36px;border:3px solid;border-radius:18px;background:#fff;}
+.sj_sys_box .l{flex:0 0 330px;}
+.sj_sys_box .r{flex:1;font-size:18px;line-height:1.65;color:#222;letter-spacing:-.4px;}
+.sj_sys_box .r p{margin:0 0 4px;}
+.sj_sys_box .r strong{font-size:19px;font-weight:800;color:#111;}
+.sj_sys_box .tag{display:block;padding:10px 0;border-radius:8px;color:#fff;text-align:center;font-size:21px;font-weight:800;letter-spacing:-.5px;}
+.sj_sys_box .tag em{font-style:normal;color:rgba(255,255,255,.7);margin-right:6px;}
+.sj_sys_box .q{margin:20px 0 0;font-size:19px;font-weight:800;line-height:1.5;letter-spacing:-.6px;}
+.sj_sys_box.c4{border-color:#d07272;} .sj_sys_box.c4 .tag{background:#c96565;} .sj_sys_box.c4 .q{color:#c96565;}
+.sj_sys_box.c1{border-color:#4a7fa8;} .sj_sys_box.c1 .tag{background:#4a7fa8;} .sj_sys_box.c1 .q{color:#4a7fa8;}
+.sj_sys_box.c6{border-color:#2f8a5f;} .sj_sys_box.c6 .tag{background:#2f8a5f;} .sj_sys_box.c6 .q{color:#2f8a5f;}
+.sj_sys_box.c2{border-color:#2aa3ad;} .sj_sys_box.c2 .tag{background:#2aa3ad;} .sj_sys_box.c2 .q{color:#2aa3ad;}
+.sj_sys_box.c3{border-color:#c9a04a;} .sj_sys_box.c3 .tag{background:#c9a04a;} .sj_sys_box.c3 .q{color:#c9a04a;}
+.sj_sys_box.c7{border-color:#9b3d9e;} .sj_sys_box.c7 .tag{background:#9b3d9e;} .sj_sys_box.c7 .q{color:#9b3d9e;}
+.sj_sys_box.c8{border-color:#3a86d0;} .sj_sys_box.c8 .tag{background:#3a86d0;} .sj_sys_box.c8 .q{color:#3a86d0;}
+.sj_sys_box.c5{border-color:#7b57d6;} .sj_sys_box.c5 .tag{background:#7b57d6;} .sj_sys_box.c5 .q{color:#7b57d6;}
+.sj_hscroll{max-width:840px;overflow-x:auto;padding-bottom:10px;}
+.sj_hscroll img,.sj_hscroll .sj_ph{max-width:none !important;width:1723px;height:auto;}
+.sj_hscroll::-webkit-scrollbar{height:8px;} .sj_hscroll::-webkit-scrollbar-thumb{background:#bbb;border-radius:4px;}
+.sj_tbl td.gr{color:#1f8a4c;font-weight:700;}
+.sj_tbl td.rd{color:#c90000;font-weight:700;}
+.sj_note{margin:25px 0 0;padding:22px 25px;background:#f7f7f7;border-radius:4px;list-style:none;font-size:16px;color:#555;line-height:1.75;}
+.sj_note li:before{content:'※ ';color:#d2001a;}
+.sj_apply_wrap{margin:48px 0 50px;text-align:center;}
+.sj_apply{display:inline-flex;align-items:center;justify-content:center;width:360px;height:66px;border-radius:12px;background:#b51e32;color:#fff !important;font-size:22px;font-weight:800;letter-spacing:-.5px;transition:background .2s;}
+.sj_apply:hover{background:#9a1628;}
+mark.chk{background:#fff2a8;color:inherit;padding:0 3px;border-radius:3px;}
+mark.chk:after{content:' [평촌 확인]';font-size:11px;color:#b8860b;font-weight:700;}
+
+/* ===== 모바일 (화면 폭 900px 이하) ===== */
+.sj_tw{position:relative;}
+@media (max-width:900px){
+  .all_wrap{min-width:0 !important;}
+  .sj_in,.sj_diff_in,.sj_voice_in,.sj_core_in,.sj_doc .sj_in{width:auto !important;padding:0 16px;box-sizing:border-box;}
+  .sj_img,.sj_ph{max-width:100% !important;height:auto;}
+  .sj_yt,.sj_diff_in .sj_yt,.sj_voice_in .sj_yt,.sj_core_in .sj_yt{width:100% !important;}
+  .sj_hero .sj_in{padding:0;}
+  .sj_hero_box{zoom:var(--sjk,1);}
+  .sj_diff_in img,.sj_voice_in img,.sj_core_in img,.sj_points img,.sj_sec img{max-width:100%;height:auto;}
+  .sj_result_box{height:calc(870px * var(--sjk,1));}
+  .sj_result_title{zoom:var(--sjk,1);}
+  .sj_story_head{width:100%;}
+  .sj_diffwrap{padding:60px 0 0;}
+  .sj_bg24{display:none;}
+  .sj_diff_txt h2{font-size:34px;letter-spacing:-1.5px;}
+  .sj_diff_txt p{font-size:18px;}
+  .sj_diff_bgimg,.sj_core_bgimg{width:1000px;margin-left:-500px;opacity:.6;}
+  .sj_points{width:auto;padding:50px 16px 80px;}
+  .sj_stack{top:60px;margin-bottom:20px;border-radius:16px;}
+  .sj_voice{padding:60px 0 70px;}
+  .sj_core{padding:60px 0 80px;}
+  .sj_core_grid{width:auto;padding:0 16px;margin-top:40px;grid-template-columns:1fr 1fr;gap:24px 12px;}
+  .sj_core_grid img{width:100% !important;height:auto;}
+  .sj_core_grid .sj_reveal{transform:translateY(40px);}
+  /* 탭 */
+  .sj_tab{top:56px;}
+  .sj_d1 li{width:auto;flex:1;}
+  .sj_d1 a{height:52px;line-height:52px;font-size:15px;}
+  .sj_d2 ul{height:56px;justify-content:flex-start;overflow-x:auto;padding:0 10px;box-sizing:border-box;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .sj_d2 ul::-webkit-scrollbar{display:none;}
+  .sj_d2 a,.sj_d2 ul[data-g="3"] a{height:38px;line-height:38px;padding:0 14px;font-size:14px;border-radius:7px;}
+  /* 모집요강 */
+  .sj_doc{padding:40px 0 70px;}
+  .sj_doc_head{padding:0 0 24px;}
+  .sj_doc_head p{font-size:18px;margin-bottom:10px;}
+  .sj_doc_head h2{font-size:29px;letter-spacing:-1px;word-break:keep-all;}
+  .sj_sec{padding-top:80px;margin-top:-40px;scroll-margin-top:110px;}
+  .sj_doc_head + .sj_sec{padding-top:40px;margin-top:-40px;}
+  .sj_sec h3{font-size:22px;margin-bottom:16px;}
+  .sj_sec h4,.sj_dot,.sj_sq{font-size:18px !important;margin:28px 0 12px !important;}
+  .sj_tw{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  .sj_tbl{font-size:14px;line-height:1.55;}
+  .sj_tbl th,.sj_tbl td{padding:12px 10px;}
+  .sj_tbl tbody th{width:90px;}
+  .sj_sch,.sj_rf{min-width:640px;}
+  .sj_hours{min-width:720px;}
+  .sj_hours th,.sj_hours td{font-size:13px;padding:10px 2px;}
+  .sj_tt{min-width:560px;}
+  .sj_tt td{font-size:14px;padding:12px 6px;}
+  .sj_prog{min-width:520px;}
+  .sj_prog td{font-size:14px;padding:12px 6px;}
+  .sj_pills{width:100%;max-width:240px;gap:8px;}
+  .sj_pills span{font-size:13px;padding:7px 8px;white-space:normal;}
+  .sj_note,.sj_more{font-size:14px;padding:16px 16px;}
+  .sj_rule li p{font-size:13px;}
+  .sj_fold summary{font-size:13px;padding:7px 14px;}
+  .sj_sys{margin-top:30px;gap:16px;}
+  .sj_sys_box{flex-direction:column;align-items:stretch;gap:14px;padding:22px 18px;border-width:2px;border-radius:14px;}
+  .sj_sys_box .l{flex:none;}
+  .sj_sys_box .tag{font-size:17px;padding:8px 0;}
+  .sj_sys_box .q{font-size:16px;margin-top:12px;}
+  .sj_sys_box .q br{display:none;}
+  .sj_sys_box .r{font-size:14px;}
+  .sj_sys_box .r strong{font-size:15px;}
+  .sj_apply_wrap{margin:30px 0 36px;}
+  .sj_apply{width:100%;max-width:360px;height:56px;font-size:19px;}
+  .sj_hscroll{max-width:100%;}
+  .sj_hscroll img,.sj_hscroll .sj_ph{width:1200px !important;}
+}
+</style>
+
+<div class="sj">
+
+<!-- ① 메인 비주얼 -->
+<section class="sj_hero">
+    <div class="sj_in">
+            <!-- 배경+글자(sj_title_base) 위에 24 그래픽(sj_title_24)이 아래에서 올라오는 효과 -->
+        <div class="sj_hero_box">
+            <img class="sj_hero_base" src="sj_title_base.jpg" width="870" height="870" alt="THE 소수정규반 - 더 소수, 더 깊이, 더 종로. N수 1월 시작 선행반, 1:1 과외식 클리닉 수국영 책임담임제, 1월 4일(월) 개강">
+            <img class="sj_hero_24" src="sj_title_24.jpg" width="420" height="425" alt="">
+            <a class="sj_hero_btn" href="#" aria-label="온라인 원서접수"></a>
+        </div>
+        </div>
+</section>
+
+<!-- ② 더 소수 · 더 깊이 · 더 종로
+     화면이 고정된 채로 스크롤하면 이미지만 바뀝니다.
+     이미지: sj_story01.jpg ~ sj_story03.jpg (870 x 976)
+     이미지가 없으면 같은 디자인을 코드로 임시 표시합니다. -->
+<section class="sj_pin" id="sjPin">
+    <div class="sj_pin_in">
+        <div class="sj_pin_stage">
+        <div class="sj_pin_layer on"><img src="sj_story01.jpg" width="870" height="976" alt="더 소수 - 소수정예로"></div><div class="sj_pin_layer"><img src="sj_story02.jpg" width="870" height="976" alt="더 깊이 - 더 깊이 이해하고"></div><div class="sj_pin_layer"><img src="sj_story03.jpg" width="870" height="976" alt="더 종로 - 결과로 증명합니다."></div>        </div>
+    </div>
+</section>
+
+<!-- ③ 24명 vs 100명 -->
+<section class="sj_compare">
+    <div class="sj_reveal"><img class="sj_img" src="sj_compare.png" width="870" height="896" alt="③ 24명 vs 100명 비교"></div>
+</section>
+
+<!-- ④ 종로는 결과로 증명한다
+     글자 이미지: sj_result.png (870x870, 투명 배경)
+     배경 영상(선택): sj_result_bg.mp4  + 첫 화면 이미지 sj_result_bg.jpg -->
+<section class="sj_result">
+    <div class="sj_result_box">
+                <video class="sj_result_video" autoplay loop muted playsinline preload="auto" poster="sj_result_bg.jpg">
+            <source src="sj_result_bg.mp4" type="video/mp4">
+        </video>
+                <div class="sj_result_overlay"></div>
+        <div class="sj_result_title"><img class="sj_img" src="sj_result.png" width="870" height="870" alt="④ 종로는 결과로 증명한다 (만족도)"></div>
+    </div>
+</section>
+
+<!-- ⑤ THE 소수정규반은 소수정예 24명으로 차이를 만든다 + 영상 + ⑥ 특징 카드 (큰 "24" 배경 공유) -->
+<section class="sj_diffwrap">
+    <img class="sj_diff_bgimg" src="sj_diff_bg.png" alt="" aria-hidden="true">
+    <div class="sj_diff_in">
+        <div class="sj_reveal"><img src="sj_diff.png" width="870" height="505" alt="더 소수, 더 깊이, 더 종로 - THE 소수정규반은 소수정예 24명으로 차이를 만든다!"></div>
+        <div class="sj_reveal"><div class="sj_yt"><iframe src="https://www.youtube.com/embed/8p5rEp367SQ" title="YouTube" allowfullscreen loading="lazy"></iframe></div></div>    </div>
+    <div class="sj_points">
+        <div class="sj_stack"><img class="sj_img" src="sj_point01.png" width="780" height="944" alt="⑥ 시대의 필연"></div>
+        <div class="sj_stack"><img class="sj_img" src="sj_point02.png" width="780" height="944" alt="⑥ 1대1 밀착의 힘"></div>
+        <div class="sj_stack"><img class="sj_img" src="sj_point03.png" width="780" height="944" alt="⑥ 결과로 증명하는 교육"></div>
+    </div>
+</section>
+
+<!-- ⑦ 학생 인터뷰 -->
+<section class="sj_voice">
+    <video class="sj_voice_video" autoplay loop muted playsinline poster="sj_voice_bg.jpg"><source src="sj_voice_bg.mp4" type="video/mp4"></video>
+    <div class="sj_voice_in">
+        <div class="sj_reveal"><img class="sj_img" src="sj_voice.png" width="870" height="282" alt="⑦ 직접 경험한 학생들이 말합니다"></div>
+        <div class="sj_reveal"><div class="sj_yt"><iframe src="https://www.youtube.com/embed/prSFzthLmg0" title="YouTube" allowfullscreen loading="lazy"></iframe></div></div>    </div>
+</section>
+
+<!-- ⑧ 8대 핵심 경쟁력 -->
+<section class="sj_core">
+    <img class="sj_core_bgimg" src="sj_core_bg.png" alt="" aria-hidden="true">
+    <div class="sj_core_in">
+        <div class="sj_reveal"><img class="sj_img" src="sj_core.png" width="870" height="436" alt="⑧ THE 소수정규반 8대 핵심 경쟁력"></div>
+            </div>
+    <div class="sj_core_grid">
+        <div class="sj_reveal"><img class="sj_img" src="sj_core01.png" width="508" height="613" alt="⑧ 경쟁력 카드 1"></div><div class="sj_reveal"><img class="sj_img" src="sj_core02.png" width="508" height="613" alt="⑧ 경쟁력 카드 2"></div><div class="sj_reveal"><img class="sj_img" src="sj_core03.png" width="508" height="613" alt="⑧ 경쟁력 카드 3"></div><div class="sj_reveal"><img class="sj_img" src="sj_core04.png" width="508" height="613" alt="⑧ 경쟁력 카드 4"></div><div class="sj_reveal"><img class="sj_img" src="sj_core05.png" width="508" height="613" alt="⑧ 경쟁력 카드 5"></div><div class="sj_reveal"><img class="sj_img" src="sj_core06.png" width="508" height="613" alt="⑧ 경쟁력 카드 6"></div><div class="sj_reveal"><img class="sj_img" src="sj_core07.png" width="508" height="613" alt="⑧ 경쟁력 카드 7"></div><div class="sj_reveal"><img class="sj_img" src="sj_core08.png" width="508" height="613" alt="⑧ 경쟁력 카드 8"></div>    </div>
+</section>
+
+<!-- 고정 탭 (본원과 같은 2단 메뉴) -->
+<nav class="sj_tab" aria-label="페이지 메뉴">
+    <div class="sj_d1"><ul>
+        <li class="on" data-g="1"><a href="#sj1-1">모집요강</a></li>
+        <li data-g="2"><a href="#sj2-1">수업안내</a></li>
+        <li data-g="3"><a href="#" class="sj_drop">더탁월함</a></li>
+        <li><a href="/teacher_list.php">명품강사진</a></li>
+    </ul></div>
+    <div class="sj_d2">
+        <ul class="on" data-g="1">
+            <li class="on"><a href="#sj1-1">모집안내</a></li>
+            <li><a href="#sj1-2">선발기준</a></li>
+            <li><a href="#sj1-3">장학제도</a></li>
+            <li><a href="#sj1-4">수강료</a></li>
+            <li><a href="#sj1-5">등록절차</a></li>
+        </ul>
+        <ul data-g="2">
+            <li><a href="#sj2-1">표준수업시수</a></li>
+            <li><a href="#sj2-2">시간표</a></li>
+            <li><a href="#sj2-3">표준커리큘럼</a></li>
+            <li><a href="#sj2-4">실전모의고사</a></li>
+        </ul>
+        <ul data-g="3">
+            <li><a href="https://www.jongro.co.kr/the_program/small_class.asp" target="_blank" rel="noopener">소수정예 수업</a></li>
+            <li><a href="https://www.jongro.co.kr/the_program/homeroom.asp" target="_blank" rel="noopener">책임담임</a></li>
+            <li><a href="https://www.jongro.co.kr/the_program/diagnosis.asp" target="_blank" rel="noopener">출발점진단</a></li>
+            <li><a href="https://www.jongro.co.kr/the_program/daily_care.asp" target="_blank" rel="noopener">데일리 케어 시스템</a></li>
+            <li><a href="https://www.jongro.co.kr/the_program/weekly_test.asp" target="_blank" rel="noopener">실전주간평가</a></li>
+            <li><a href="https://www.jongro.co.kr/the_program/weekend_care.asp" target="_blank" rel="noopener">주말올케어프로그램</a></li>
+            <li><a href="https://www.jongro.co.kr/the_program/the_next.asp" target="_blank" rel="noopener">THE NEXT 모의고사</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- 모집요강 -->
+<section class="sj_doc">
+<div class="sj_in">
+    <div class="sj_doc_head">
+        <p>2027년 평촌 종로</p>
+        <h2><em>“THE 소수정규반”</em> 모집요강</h2>
+    </div>
+
+    <div class="sj_sec" id="sj1-1">
+        <h3><b>1.</b>모집안내</h3>
+        <div class="sj_tw"><table class="sj_tbl"><tbody>
+            <tr><th>개강일</th><td>2027년 1월 4일(월)</td></tr>
+            <tr><th>제출서류</th><td>2027학년도 수능 및 평가원 성적표<br>입학원서(온라인 원서접수)</td></tr>
+            <tr><th>전형방법</th><td>무시험 성적전형<br>무시험 특별전형</td></tr>
+        </tbody></table></div>
+        <ul class="sj_note">
+            <li>장학생의 경우 평가원 발행 성적표 원본을 개강 전 반드시 제출해 주셔야 합니다.</li>
+            <li>성적 및 서류위조자는 입학이 불가하며, 사실과 다를 경우 입학 후에도 합격이 취소됩니다.</li>
+            <li>평가원 및 수능 성적표 발급: <a href="https://csatreportcard.kice.re.kr/main.do" target="_blank" rel="noopener">바로가기 →</a></li>
+        </ul>
+    </div>
+
+    <div class="sj_sec" id="sj1-2">
+        <h3><b>2.</b>선발기준</h3>
+        <h4>가. 무시험 성적전형</h4><p>2027학년도 수능 또는 평가원 성적 기준</p>
+        <div class="sj_tw"><table class="sj_tbl center"><thead><tr><th>구분</th><th>자격 기준</th></tr></thead><tbody>
+            <tr><th>2027학년도 수능<br>또는 평가원 성적</th><td>국수영탐(1) 중 3과목 합 8등급 이내</td></tr>
+        </tbody></table></div>
+        <h4>나. 무시험 특별전형</h4>
+        <div class="sj_tw"><table class="sj_tbl"><thead><tr><th>전형구분</th><th>자격 기준</th></tr></thead><tbody>
+            <tr><th>특별전형 I<br>(과학고/영재학교)</th><td>과고, 영재고 졸업(예정)자</td></tr>
+            <tr><th>특별전형 II<br>(외고/국제고)</th><td>외고, 국제고 졸업(예정)자</td></tr>
+            <tr><th>특별전형 III<br>(자사고/지정 우수고)</th><td>자사고, 지정 우수고 졸업(예정)자</td></tr>
+            <tr><th>특별전형 IV<br>(우수대학교)</th><td>의·약학계열(의, 치, 한, 수, 약학) 및 서울소재 주요대학 합격생 또는 재학생</td></tr>
+        </tbody></table></div>
+        <ul class="sj_note"><li>지정 우수고: 각 종로학원 본원이 지정한 고교입니다.</li></ul>
+    </div>
+
+    <div class="sj_sec" id="sj1-3">
+        <h3><b>3.</b>장학제도</h3>
+        <div class="sj_tw"><table class="sj_tbl sj_sch"><colgroup><col style="width:100px"><col style="width:110px"><col style="width:80px"><col></colgroup><thead>
+            <tr><th>구분</th><th colspan="2">장학 혜택<br>(수강료)</th><th>자격조건</th></tr>
+        </thead><tbody>
+            <tr><th rowspan="8">입학<br>장학금</th><td class="g" rowspan="6">수능<br>or<br>9월 평가원</td><td class="p" rowspan="2">100%</td><td>수능 : 국수탐(1) 등급합 4 이내</td></tr>
+            <tr><td>9평 : 국수탐(1) 등급합 3 이내</td></tr>
+            <tr><td class="p" rowspan="2">50%</td><td>수능 : 국수탐(1) 등급합 5 이내</td></tr>
+            <tr><td>9평 : 국수탐(1) 등급합 4 이내</td></tr>
+            <tr><td class="p" rowspan="2">30%</td><td>수능 : 국수탐(1) 등급합 6 이내</td></tr>
+            <tr><td>9평 : 국수탐(1) 등급합 5 이내</td></tr>
+            <tr><td class="g" rowspan="2">교과</td><td class="p">100%</td><td>국수영탐 교과평균 1.4 이내</td></tr>
+            <tr><td class="p">50%</td><td>국수영탐 교과평균 1.5 이내</td></tr>
+            <tr><th rowspan="2">모의고사<br>장학</th><td class="p" colspan="2">100%</td><td>매월 모의고사 국수사과 백분위 평균 학원내 석차 1% 이내<br>(단, 영어 2등급 이상 필수)</td></tr>
+            <tr><td class="p" colspan="2">50%</td><td>매월 모의고사 국수사과 백분위 평균 학원내 석차 2% 이내<br>(단, 영어 2등급 이상 필수)</td></tr>
+            <tr><th rowspan="5">기타<br>장학금</th><td class="g" rowspan="3">대학생</td><td class="p">100%</td><td>의치약한수 계열 대학, 서울대, 연세대(서울), 고려대(서울), KAIST 합격생 및 재학생</td></tr>
+            <tr><td class="p">50%</td><td>서강대, 성균관대, 한양대(서울) POSTECH 합격생 및 재학생</td></tr>
+            <tr><td class="p">30%</td><td>중앙대(서울), 경희대(서울), 서울시립대, 이화여대, 건국대(서울),<br>GIST, UNIST, DGIST, KENTEC 합격생 및 재학생</td></tr>
+            <tr><td class="g">형제/자매</td><td class="p">10%</td><td>형제/자매 동시 N수 종합반 재원(가족관계 증명서 필수 제출)</td></tr>
+            <tr><td class="g">재도전</td><td class="p">10%</td><td>강남하이퍼학원, 청솔학원 모든 지점 졸업생의 재도전 (4개월 이상 재원 필수)</td></tr>
+        </tbody></table></div>
+        <div class="sj_more">
+            <p class="sj_more_t"><i>※</i> 장학금 유의사항</p>
+            <ol class="sj_rule">
+                <li>본 장학제도는 2028 THE 소수정규반 입학생에게만 적용됩니다. (2028 재수정규 2월 정규반(2월 22일 개강)부터 상향될 수 있습니다.)</li>
+                <li>입학성적 우수장학금은 종강때까지 매월 지급됩니다.</li>
+                <li>9월 모평 성적 우수자 전형 장학은 모집인원의 5% 내에서 선착순 적용됩니다.</li>
+            </ol>
+            <details class="sj_fold">
+                <summary><span class="o">유의사항 더 보기</span><span class="c">접기</span></summary>
+                <ol class="sj_rule" start="4">
+                    <li>모든 장학금은 학생에게 유리한 조건의 장학기준을 우선하여 적용합니다. (중복 적용 불가)
+                        <p>* 성적표 증빙 이후부터 수강료에 적용되며, 소급적용은 되지 않습니다.<br>* 교재비, 모의고사비는 장학금에 포함되지 않습니다.</p></li>
+                    <li>다음 각 호에 해당하는 경우, 장학금 지급을 중지 또는 취소하며 이미 지급된 장학금이 있을 경우 즉시 회수합니다.
+                        <p>① 학원 규정에 의해 징계처분(정학 이상)을 받은 자<br>② 학원 규정에 의해 제적처분을 받은 자<br>③ 정당한 사유 없이 자퇴한 자<br>④ 매월 평균 출석률이 95% 이하인 자<br>⑤ 개인 사정(자진 의사)으로 중도 퇴원한 자</p></li>
+                    <li>상기 장학 규정은 현재 기준이며 운영 방침에 따라서 일부 변경될 수 있습니다.</li>
+                </ol>
+            </details>
+        </div>
+    </div>
+
+    <div class="sj_sec" id="sj1-4">
+        <h3><b>4.</b>수강료</h3>
+        <div class="sj_tw"><table class="sj_tbl center"><thead><tr><th>구분</th><th>평촌 종로</th></tr></thead><tbody>
+            <tr><th>수강료(월)</th><td>1,495,000원</td></tr>
+        </tbody></table></div>
+        <ul class="sj_note">
+            <li>수익자 부담금(교재비, 급식비, 셔틀비, 모의고사·콘텐츠비) 별도</li>
+            <li>환불규정: 학원의 설립·운영 및 과외교습에 관한 법률 시행령 제18조 교습비 반환기준에 따릅니다.
+            <details class="sj_fold sj_refund">
+            <summary><span class="o">법령에 따른 교습비 반환기준 보기</span><span class="c">접기</span></summary>
+            <div class="sj_refund_in">
+                <p class="sj_more_t"><i>※</i> 교습비등 반환기준 <small>(학원법 시행령 제18조제3항 관련 [별표 4])</small></p>
+                <div class="sj_tw"><table class="sj_tbl sj_sch sj_rf"><colgroup><col style="width:190px"><col style="width:220px"><col></colgroup><thead>
+                    <tr><th>구분</th><th>반환사유 발생일</th><th>반환금액</th></tr>
+                </thead><tbody>
+                    <tr><td class="g">학습자가 학원으로부터<br>격리된 경우</td><td>격리된 날</td><td>이미 납부한 교습비등을 일할 계산한 금액 중, 교습 시작일부터 격리된 날 전날까지의 금액을 뺀 금액</td></tr>
+                    <tr><td class="g">학원이 교습을 할 수<br>없게 된 경우</td><td>교습을 할 수 없게 된 날</td><td>이미 납부한 교습비등을 일할 계산한 금액 중, 교습 시작일부터 교습을 할 수 없게 된 날 전날까지의 금액을 뺀 금액</td></tr>
+                    <tr><td class="g" rowspan="4">학습자 본인의 의사로<br>수강을 포기한 경우<br><span>(교습기간 1개월 이내)</span></td><td>교습 시작 전</td><td>이미 납부한 교습비등의 전액</td></tr>
+                    <tr><td>총 교습시간의 1/3 경과 전</td><td>이미 납부한 교습비등의 2/3에 해당하는 금액</td></tr>
+                    <tr><td>총 교습시간의 1/3 경과 후 ~ 1/2 경과 전</td><td>이미 납부한 교습비등의 1/2에 해당하는 금액</td></tr>
+                    <tr><td>총 교습시간의 1/2 경과 후</td><td>반환하지 않음</td></tr>
+                    <tr><td class="g" rowspan="2">학습자 본인의 의사로<br>수강을 포기한 경우<br><span>(교습기간 1개월 초과)</span></td><td>교습 시작 전</td><td>이미 납부한 교습비등의 전액</td></tr>
+                    <tr><td>교습 시작 후</td><td>반환사유가 발생한 해당 월의 반환 대상 교습비등(1개월 이내 기준으로 산출)에 나머지 월의 교습비등 전액을 합산한 금액</td></tr>
+                </tbody></table></div>
+                <ul class="sj_note">
+                    <li>총 교습시간은 교습기간 중의 총 교습시간을 말하며, 반환금액의 산정은 반환사유가 발생한 날까지 경과된 교습시간을 기준으로 합니다.</li>
+                    <li>원격교습의 경우 반환금액은 교습내용을 실제 수강한 부분(인터넷으로 수강하거나 학습기기로 저장한 것)에 해당하는 금액을 뺀 금액으로 합니다.</li>
+                    <li>원문 확인: <a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290261" target="_blank" rel="noopener">국가법령정보센터 바로가기 →</a></li>
+                </ul>
+            </div>
+        </details></li>
+        </ul>
+    </div>
+
+    <div class="sj_sec" id="sj1-5">
+        <h3><b>5.</b>상담 및 등록</h3>
+        <img class="sj_img" src="sj_step.png" width="870" height="309" alt="⑤ 등록절차 STEP 1~4">        <div class="sj_apply_wrap"><a class="sj_apply" href="#" aria-label="온라인 원서접수">온라인 원서접수</a></div>
+    </div>
+
+    <div class="sj_sec" id="sj2-1">
+        <h3><b>6.</b>표준수업시수</h3>
+        <h4 class="sj_dot">THE 소수정규반 표준 시수</h4>
+        <div class="sj_tw"><table class="sj_tbl sj_red sj_hours"><thead>
+            <tr><th colspan="2" rowspan="2">구분</th><th colspan="3">국어</th><th colspan="3">수학</th><th rowspan="2">영어</th><th colspan="2">탐구</th><th rowspan="2">한국사</th><th rowspan="2">논술</th><th rowspan="2">실주평</th><th rowspan="2">계</th></tr>
+            <tr><th>독서와<br>작문</th><th>문학</th><th>화법과<br>언어</th><th>대수</th><th>미적분</th><th>확률과<br>통계</th><th>통사</th><th>통과</th></tr>
+        </thead><tbody>
+            <tr><td class="k" colspan="2">집중</td><td>3</td><td>3</td><td>1</td><td>3</td><td>3</td><td>2</td><td>2</td><td>3</td><td>4</td><td></td><td></td><td>3</td><td>27</td></tr>
+            <tr><td class="k" rowspan="2">선택</td><td class="k v">심<br>화</td><td colspan="3"></td><td colspan="3"></td><td>2</td><td></td><td></td><td>1</td><td>2</td><td></td><td>5</td></tr>
+            <tr><td class="k v">실<br>전</td><td colspan="3">2~4</td><td colspan="3">2~4</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td>5~9</td></tr>
+        </tbody></table></div>
+
+        <h4 class="sj_dot">더 종로 특별 프로그램</h4>
+        <div class="sj_tw"><table class="sj_tbl sj_red sj_prog"><thead>
+            <tr><th>구분</th><th>주간시수</th><th>비고</th></tr>
+        </thead><tbody>
+            <tr><td>수학책임담임제 (1:1 클리닉)</td><td>50분 내외</td><td>전 재원생 필수 프로그램</td></tr>
+            <tr><td>국어책임담임제 (1:1 클리닉)</td><td>50분 내외</td><td rowspan="2">상담을 통해 국어 또는 영어<br>취약과목 우선 배정</td></tr>
+            <tr><td>영어책임담임제 (1:1 클리닉)</td><td>50분 내외</td></tr>
+            <tr><td>데일리 케어 시스템(DCS)</td><td>2 ~ 10</td><td>월~금 일일 2시간 완성 시스템</td></tr>
+            <tr><td>주말 올 케어 프로그램(WCP)</td><td>4 ~ 14</td><td>토, 일 13시부터 집중 관리</td></tr>
+        </tbody></table></div>
+        <ul class="sj_note"><li>상기 표준수업시수는 각 학원의 학사운영에 따라 조정될 수 있습니다.</li></ul>
+    </div>
+
+    <div class="sj_sec" id="sj2-2">
+        <h3><b>7.</b>표준시간표</h3>
+        <h4 class="sj_sq">주중(월요일~금요일)</h4>
+        <div class="sj_tw"><table class="sj_tbl sj_tt"><colgroup><col style="width:20%"><col style="width:32%"><col></colgroup><thead><tr><th>교시</th><th>시간</th><th>내용</th></tr></thead><tbody>
+            <tr><td class="k">등원</td><td class="t">07:50 ~ 08:00</td><td>조례</td></tr>
+            <tr><td class="k">0교시</td><td class="t">08:00 ~ 08:20</td><td>종로핵심체크 외<br>(영어듣기, 영단어, 1일 1독)</td></tr>
+            <tr><td class="k s">1교시</td><td class="t" rowspan="4">08:30 ~ 12:20</td><td rowspan="4">소수정예 수준별 맞춤 정규수업</td></tr>
+            <tr><td class="k s">2교시</td></tr>
+            <tr><td class="k s">3교시</td></tr>
+            <tr><td class="k s">4교시</td></tr>
+            <tr><td class="k">중식</td><td class="t">12:20 ~ 13:20</td><td>점심</td></tr>
+            <tr><td class="k s">5교시</td><td class="t" rowspan="5">13:30 ~ 17:50</td><td rowspan="5"><div class="sj_pills">선택(심화, 실전)수업<span class="c1 sm">1:1 과외식 클리닉 국수영 책임담임제</span><span class="c2">1:1 학습컨설팅</span><span class="c3">1:1 질의응답</span>자기주도학습(필수)</div></td></tr>
+            <tr><td class="k s">6교시</td></tr>
+            <tr><td class="k s">7교시</td></tr>
+            <tr><td class="k s">8교시</td></tr>
+            <tr><td class="k s">9교시</td></tr>
+            <tr><td class="k">석식</td><td class="t">17:50 ~ 18:50</td><td>저녁</td></tr>
+            <tr><td class="k">자기주도학습</td><td class="t">18:50 ~ 22:00</td><td><div class="sj_pills"><span class="c4">데일리 케어 시스템 운영</span><span class="c3">1:1 질의응답</span>자기주도학습(필수)<br>테마특강수업</div></td></tr>
+        </tbody></table></div>
+        <h4 class="sj_sq">주말(토요일~일요일)</h4>
+        <div class="sj_tw"><table class="sj_tbl sj_tt"><colgroup><col style="width:19%"><col style="width:20%"><col><col></colgroup><thead><tr><th>교시</th><th>시간</th><th>토요일</th><th>일요일</th></tr></thead><tbody>
+            <tr><td class="k">등원</td><td class="t">08:50</td><td>출석체크</td><td>등원체크 (10:00)</td></tr>
+            <tr><td class="k s">1교시</td><td class="t" rowspan="3">09:00 ~ 12:20</td><td rowspan="3"><div class="sj_pills"><span class="c5">실전주간평가(국수영)</span>자기주도학습(필수)</div></td><td rowspan="3">자기주도학습(선택)</td></tr>
+            <tr><td class="k s">2교시</td></tr>
+            <tr><td class="k s">3교시</td></tr>
+            <tr><td class="k">중식</td><td class="t">12:20 ~ 13:20</td><td colspan="2">점심</td></tr>
+            <tr><td class="k s">4교시</td><td class="t" rowspan="3">13:30 ~ 17:50</td><td rowspan="3">자기주도학습(필수)</td><td rowspan="3">자기주도학습(선택)</td></tr>
+            <tr><td class="k s">5교시</td></tr>
+            <tr><td class="k s">6교시</td></tr>
+            <tr><td class="k">석식</td><td class="t">17:50 ~ 18:50</td><td colspan="2">저녁<br>(하원가능)</td></tr>
+            <tr><td class="k">자기주도학습</td><td class="t">18:50 ~ 22:00</td><td colspan="2">자기주도학습(선택)</td></tr>
+        </tbody></table></div>
+        <ul class="sj_note">
+            <li>상기 표준시간표는 각 학원의 학사운영에 따라 조정될 수 있습니다.</li>
+            <li>토요일은 17시까지 의무이며, 이후 자기주도학습(선택)으로 진행합니다.</li>
+            <li>일요일(공휴일)은 자율 등원(선택)입니다.</li>
+        </ul>
+        <div class="sj_sys">
+            <div class="sj_sys_box c1">
+                <div class="l"><b class="tag"><em>01</em> 1:1 과외식 클리닉</b><p class="q">“말뿐인 관리가 아닙니다.<br>학생을 이해하는 교사가, 성장의<br>전 과정을 설계합니다”</p></div>
+                <div class="r"><p>한 선생님이 학생 15-20명을 담당하는 국수영 밀착 관리 시스템. 전문 강사진이 학생별 학습 플랜을 직접 수립하고 1:1 과외식 케어 클리닉을 통해 성적을 만듭니다.</p><strong>수학책임담임제 · 국어/영어책임담임제</strong></div>
+            </div>
+            <div class="sj_sys_box c6">
+                <div class="l"><b class="tag"><em>02</em> 수업 이해 체크</b><p class="q">“모르는 부분을 찾아내고 해결하는 것이<br>학습의 본질입니다”</p></div>
+                <div class="r"><p>수업 직후 수업 테마별 이해도를 체크하고, 이해 안된 문항, 개념풀이에 관한 내용을 작성해서 제출합니다.</p><strong>수업 → 테마별 이해도 체크 → 미해결 문항 제출</strong></div>
+            </div>
+            <div class="sj_sys_box c4">
+                <div class="l"><b class="tag"><em>03</em> 데일리 케어 시스템</b><p class="q">“매일의 학습을 점검하고, 당일<br>부족한 부분을 보완합니다”</p></div>
+                <div class="r"><p>교사의 이해도 진단과 조교의 맞춤 보충을 연계해 매일 2시간, 개념 재정립과 오답 분석·유사문항 훈련을 진행합니다.</p><strong>학습 진단 → 개별 보완 → 성취도 재점검</strong></div>
+            </div>
+            <div class="sj_sys_box c5">
+                <div class="l"><b class="tag"><em>04</em> 실전주간평가(국수영)</b><p class="q">“매주의 진단이, 다음 주의 학습<br>전략이 됩니다.”</p></div>
+                <div class="r"><p>한 주간의 배운 각 과목별(국어/수학/영어) 이해정도를 정확히 파악하고 적응력을 향상시키기 위해 전문적으로 평가하는 학습진단 및 적응훈련 시스템입니다.</p><strong>주간 평가 → 취약점 분석 → 맞춤 보완</strong></div>
+            </div>
+            <div class="sj_sys_box c7">
+                <div class="l"><b class="tag"><em>05</em> 주말 올케어 프로그램</b><p class="q">“한 주의 학습 중 부족한 부분을<br>정교하게 보완하고, 다음주<br>학습할 내용을 준비합니다”</p></div>
+                <div class="r"><p>주중에 치러진 핵심체크 결과를 바탕으로 소수정예 클리닉으로 취약 영역을 집중 보완하고, 주말 학습 계획과 실천을 점검하고, 다음 주 학습 로드맵까지 설계합니다.</p><strong>주간 분석 → 토, 일 집중 클리닉 → 학습 로드맵 설계</strong></div>
+            </div>
+            <div class="sj_sys_box c8">
+                <div class="l"><b class="tag"><em>06</em> 보완(보충)수업</b><p class="q">“나에게 필요한 학습을 선택하고,<br>취약점을 정밀하게 보완합니다.”</p></div>
+                <div class="r"><p>핵심 개념 재정립부터 최신 출제 경향을 반영한 유형 훈련까지, 반복되는 오답의 원인을 해결하고 실전에서 적용할 수 있도록 합니다.</p><strong>학습 수준 진단 → 보완 수업 선택 → 실전 적용</strong></div>
+            </div>
+            <div class="sj_sys_box c2">
+                <div class="l"><b class="tag"><em>07</em> 1:1 학습컨설팅</b><p class="q">“학습 데이터를 해석하고, 실행<br>가능한 성장 전략을 설계합니다.”</p></div>
+                <div class="r"><p>주간평가와 모의고사 결과, 학습 습관을 종합적으로 분석하여 과목별 우선순위와 주간 실천 과제를 제시하고, 실행 결과에 따라 개인별 학습 로드맵을 조정합니다.</p><strong>데이터 분석 → 개인별 전략 → 실행 점검</strong></div>
+            </div>
+            <div class="sj_sys_box c3">
+                <div class="l"><b class="tag"><em>08</em> 1:1 질의응답</b><p class="q">“공부의 완성도를 높이는<br>가장 확실한 방법, 종로학원<br>1:1 질의응답입니다.”</p></div>
+                <div class="r"><p>학생의 질문과 풀이 과정을 바탕으로 답을 확인하는 데 그치지 않고, 풀이의 근거를 설명하고 유사문항에 적용하도록 지도합니다.</p><strong>질문·풀이 확인 → 원인 교정 → 유사문항 적용</strong></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sj_sec" id="sj2-3">
+        <h3><b>8.</b>표준 커리큘럼</h3>
+        <div class="sj_hscroll"><img class="sj_img" src="sj_curri_line.jpg" width="1723" height="410" alt="표준 커리큘럼 연간 흐름 (옆으로 스크롤)"></div>
+        <div style="margin-top:40px"><img class="sj_img" src="sj_curri.jpg" width="870" height="1233" alt="표준 커리큘럼 상세"></div>
+    </div>
+
+    <div class="sj_sec" id="sj2-4">
+        <h3><b>9.</b>실전 모의고사</h3>
+        <div class="sj_tw"><table class="sj_tbl center"><thead><tr><th>시행월</th><th>시행일</th><th>모의고사명</th></tr></thead><tbody>
+            <tr><th rowspan="2">3월</th><td>19일(금)</td><td>대성 더프 모의고사</td></tr>
+            <tr><td>24일(수)</td><td>서울특별시교육청 연합학력평가</td></tr>
+            <tr><th rowspan="2">4월</th><td>15일(목)</td><td>대성 더프 모의고사</td></tr>
+            <tr><td>16일(금)</td><td class="gr">전국 종로 실전모의고사</td></tr>
+            <tr><th rowspan="3">5월</th><td>11일(화)</td><td>경기도교육청 연합학력평가</td></tr>
+            <tr><td>18일(화)</td><td>대성 더프 모의고사</td></tr>
+            <tr><td>25일(화)</td><td class="gr">더넥스트 모의고사</td></tr>
+            <tr><th rowspan="2">6월</th><td>2일(수) *미정</td><td class="rd">대학수학능력시험 모의평가</td></tr>
+            <tr><td>25일(금)</td><td>대성 더프 모의고사</td></tr>
+            <tr><th rowspan="3">7월</th><td>8일(목)</td><td>인천광역시교육청 연합학력평가</td></tr>
+            <tr><td>14일(수)</td><td class="gr">더넥스트 모의고사</td></tr>
+            <tr><td>15일(목)</td><td>대성 더프 모의고사</td></tr>
+            <tr><th rowspan="3">8월</th><td>11일(수)</td><td>대성 더프 모의고사</td></tr>
+            <tr><td>12일(목)</td><td class="gr">더넥스트 모의고사</td></tr>
+            <tr><td>25일(수) *미정</td><td class="rd">대학수학능력시험 모의평가</td></tr>
+            <tr><th rowspan="2">9월</th><td>7일(화)</td><td class="gr">전국 종로 실전모의고사</td></tr>
+            <tr><td>28일(화)</td><td>대성 더프 모의고사</td></tr>
+            <tr><th rowspan="3">10월</th><td>15일(금)</td><td>대성 더프 모의고사</td></tr>
+            <tr><td>19일(화)</td><td>서울특별시교육청 연합학력평가</td></tr>
+            <tr><td>26일(화)</td><td class="gr">전국 종로 실전모의고사</td></tr>
+            <tr><th rowspan="3">11월</th><td>1일(월)</td><td>대성 더프 모의고사</td></tr>
+            <tr><td>10일(수)</td><td class="gr">전국 종로 실전모의고사</td></tr>
+            <tr><td>18일(목)</td><td>대학수학능력시험</td></tr>
+        </tbody></table></div>
+        <ul class="sj_note">
+            <li>2027년 일정은 예정(안)이며 향후 추진과정에서 변동될 수 있습니다.</li>
+            <li>대학수학능력시험 모의평가(6, 8월)는 한국교육과정평가원에서 주관하며, 추후 일정이 변동될 수 있습니다.</li>
+        </ul>
+    </div>
+</div>
+</section>
+</div>
+
+<script>
+(function(){ function k(){ document.documentElement.style.setProperty('--sjk', Math.min(1, document.documentElement.clientWidth/870)); } k(); window.addEventListener('resize', k); })();
+(function(){
+    // 스크롤하면 나타나기
+    var els = document.querySelectorAll('.sj_reveal');
+    if('IntersectionObserver' in window){
+        var io = new IntersectionObserver(function(list){
+            list.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('on'); io.unobserve(en.target); } });
+        }, {threshold:0.15});
+        els.forEach(function(el){ io.observe(el); });
+    } else { els.forEach(function(el){ el.classList.add('on'); }); }
+
+    // ② 고정 화면에서 스크롤 위치에 따라 이미지 교체
+    var pin = document.getElementById('sjPin');
+    if(pin){
+        var stage = pin.querySelector('.sj_pin_stage'), layers = pin.querySelectorAll('.sj_pin_layer'), cur = 0;
+        var fit = function(){ var h = window.innerHeight - 90; stage.style.transform = 'scale(' + Math.min(1, h/976, (document.documentElement.clientWidth)/870) + ')'; };
+        var onScroll = function(){
+            var r = pin.getBoundingClientRect(), total = pin.offsetHeight - window.innerHeight;
+            var p = Math.min(Math.max(-r.top / Math.max(total,1), 0), 0.999);
+            var idx = Math.floor(p * layers.length);
+            if(idx !== cur){ layers[cur].classList.remove('on'); layers[idx].classList.add('on'); cur = idx; }
+        };
+        fit(); onScroll();
+        window.addEventListener('resize', fit);
+        window.addEventListener('scroll', onScroll, {passive:true});
+    }
+
+    // 2단 탭: 스크롤 위치에 맞춰 큰 탭/작은 탭 표시, '더탁월함'은 눌렀을 때 하위 메뉴만 열기
+    var d1 = document.querySelectorAll('.sj_d1 li[data-g]'), d2 = document.querySelectorAll('.sj_d2 ul');
+    var secs = ['sj1-1','sj1-2','sj1-3','sj1-4','sj1-5','sj2-1','sj2-2','sj2-3','sj2-4'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+    var manual = null;
+    function setGroup(g){
+        d1.forEach(function(li){ li.classList.toggle('on', li.getAttribute('data-g')==g); });
+        d2.forEach(function(ul){ ul.classList.toggle('on', ul.getAttribute('data-g')==g); });
+    }
+    function onNav(){
+        var cur = secs[0];
+        secs.forEach(function(sc){ if(sc.getBoundingClientRect().top < 240) cur = sc; });
+        var g = cur.id.charAt(2);
+        if(manual && manual !== g) return;
+        setGroup(g);
+        document.querySelectorAll('.sj_d2 ul[data-g="'+g+'"] li').forEach(function(li){
+            li.classList.toggle('on', li.querySelector('a').getAttribute('href') === '#'+cur.id);
+        });
+    }
+    var drop = document.querySelector('.sj_drop');
+    if(drop) drop.addEventListener('click', function(e){ e.preventDefault(); manual = (manual==='3') ? null : '3'; if(manual) setGroup('3'); else onNav(); });
+    document.querySelectorAll('.sj_tab a[href^="#sj"]').forEach(function(a){ a.addEventListener('click', function(){ manual = null; }); });
+    window.addEventListener('scroll', function(){ manual = null; onNav(); }, {passive:true});
+})();
+</script>
+
+</div>
+<div style="background:#f5f5f5;border-top:1px solid #e5e5e5;padding:40px 0;text-align:center;color:#888;font-size:13px;font-family:'Noto Sans KR',sans-serif">(하단은 기존 평촌종로 하단이 그대로 들어갑니다) · 노란 형광펜 = 평촌 기준으로 확인할 내용</div>
+</body></html>
